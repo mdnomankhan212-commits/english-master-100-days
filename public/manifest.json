@@ -1,0 +1,16 @@
+{
+  "name": "English Master 100 Days",
+  "short_name": "EnglishMaster",
+  "description": "Saifur's Vocabulary आधारित ১০০ দিনের ভোকেবুলারি লার্নিং অ্যাপ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
